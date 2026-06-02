@@ -1,4 +1,8 @@
 .env
 *.log
-.DS_Store
 node_modules
+.DS_Store
+
+# Postman environments with real secrets
+*environment*.json
+!*.example.json
